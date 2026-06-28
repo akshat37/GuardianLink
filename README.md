@@ -76,9 +76,9 @@ npm install && npm run dev
 ```
 To restart the stack anytime:
 
-cd c:\Users\Akshat\Projects\GuardianLink
-docker compose up -d        # backend + DB + Redis
-cd dashboard && npm run dev  # dashboard at localhost:5173
+1. cd c:\Users\Akshat\Projects\GuardianLink
+2. docker compose up -d        # backend + DB + Redis
+3. cd dashboard && npm run dev  # dashboard at localhost:5173
 
 ### Option B: Full stack including Android
 
