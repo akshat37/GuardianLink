@@ -74,6 +74,11 @@ cp .env.example .env.local
 npm install && npm run dev
 # → http://localhost:5173
 ```
+To restart the stack anytime:
+
+cd c:\Users\Akshat\Projects\GuardianLink
+docker compose up -d        # backend + DB + Redis
+cd dashboard && npm run dev  # dashboard at localhost:5173
 
 ### Option B: Full stack including Android
 
