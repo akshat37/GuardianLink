@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.GuardianLink" parent="android:Theme.Material.NoTitleBar">
+        <item name="android:windowBackground">@color/grey900</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/grey900</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">गार्डियनलिंक</string>
+    <string name="sos_button_label">SOS</string>
+    <string name="sos_confirm_hint">3 सेकंड होल्ड करें</string>
+    <string name="sos_sending">SOS भेजा जा रहा है…</string>
+    <string name="sos_sent">SOS भेजा गया ✓</string>
+    <string name="sos_sent_description">मदद आ रही है। शांत रहें।</string>
+    <string name="im_safe">मैं सुरक्षित हूँ</string>
+    <string name="start_shift">शिफ्ट शुरू करें</string>
+    <string name="end_shift">शिफ्ट समाप्त करें</string>
+    <string name="add_contact">संपर्क जोड़ें</string>
+    <string name="no_contacts_warning">SOS उपयोग करने से पहले आपातकालीन संपर्क जोड़ें</string>
+    <string name="sms_permission_warning">SMS अनुमति के बिना SOS काम नहीं करेगा। सक्षम करने के लिए टैप करें।</string>
+    <string name="location_permission_warning">स्थान अनुपलब्ध। SOS अंतिम ज्ञात स्थिति का उपयोग करेगा।</string>
+    <string name="test_sos">SOS टेस्ट करें</string>
+    <string name="battery_optimization_warning">बैटरी अनुकूलन GuardianLink को रोक सकता है। ठीक करने के लिए टैप करें।</string>
+    <string name="checkin_timer_label">स्वत: फॉलो-अप</string>
+    <string name="shift_active">शिफ्ट सक्रिय</string>
+    <string name="logout">लॉग आउट</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="history">इतिहास</string>
+    <string name="contacts">संपर्क</string>
+    <string name="home">होम</string>
+    <string name="view_on_map">मानचित्र पर देखें</string>
+    <string name="no_events_yet">अभी तक कोई SOS घटना नहीं। सुरक्षित रहें! 🙏</string>
+    <string name="notification_channel_name">गार्डियनलिंक स्थान</string>
+    <string name="notification_location_text">गार्डियनलिंक सक्रिय है। आपके परिवार को आपका स्थान दिख रहा है।</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="save">सहेजें</string>
+    <string name="delete">हटाएं</string>
+    <string name="edit">संपादित करें</string>
+    <string name="phone_number">फोन नंबर</string>
+    <string name="send_otp">OTP भेजें</string>
+    <string name="verify">सत्यापित करें</string>
+    <string name="resend_otp">OTP दोबारा भेजें</string>
+    <string name="name">नाम</string>
+    <string name="relationship">संबंध</string>
+</resources>

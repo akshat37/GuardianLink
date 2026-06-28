@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+/* SOS pulsing marker animation */
+@keyframes sos-pulse {
+  0%, 100% { opacity: 1; box-shadow: 0 0 0 4px rgba(211, 47, 47, 0.4); }
+  50% { opacity: 0.7; box-shadow: 0 0 0 8px rgba(211, 47, 47, 0.1); }
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="red700">#D32F2F</color>
+    <color name="red400">#EF5350</color>
+    <color name="red900">#B71C1C</color>
+    <color name="green500">#4CAF50</color>
+    <color name="amber700">#FF9800</color>
+    <color name="grey900">#121212</color>
+    <color name="grey800">#1E1E1E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="grey_text">#ABABAB</color>
+</resources>
