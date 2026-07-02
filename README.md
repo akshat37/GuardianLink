@@ -55,7 +55,7 @@ GuardianLink has three components:
 Prerequisites: Docker Desktop, Node.js 20+
 
 ```bash
-git clone https://github.com/yourusername/guardianlink.git
+git clone https://github.com/akshat37/guardianlink.git
 cd guardianlink
 
 # 1. Start backend + database
