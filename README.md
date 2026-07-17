@@ -126,6 +126,7 @@ MIT License — see [LICENSE](LICENSE). Free to use, modify, and distribute.
 
 ## Support
 
-- 🐛 **Bug reports**: [GitHub Issues](https://github.com/yourusername/guardianlink/issues)
-- 💡 **Feature requests**: [GitHub Discussions](https://github.com/yourusername/guardianlink/discussions)
-- 🔐 **Security issues**: email guardianlink-security@example.com (do not open public issues)
+- 🐛 **Bug reports**: [GitHub Issues](https://github.com/akshat37/guardianlink/issues)
+- 💡 **Feature requests**: [GitHub Discussions](https://github.com/akshat37/guardianlink/discussions)
+
+Built by [Akshat](https://github.com/akshat37) — open to collaborations and full-time roles.
